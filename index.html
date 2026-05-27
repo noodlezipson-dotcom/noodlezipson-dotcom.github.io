@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ZHAO RUNFENG | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #0f172a;
+    color: #e2e8f0;
+}
+
+/* Navbar */
+nav {
+    position: fixed;
+    width: 100%;
+    background: rgba(15, 23, 42, 0.9);
+    backdrop-filter: blur(10px);
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    z-index: 1000;
+}
+
+nav a {
+    color: #e2e8f0;
+    margin-left: 20px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+/* Hero */
+.hero {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 10%;
+    background: linear-gradient(135deg, #1e293b, #0f172a);
+}
+
+.hero h1 {
+    font-size: 50px;
+    background: linear-gradient(90deg, #38bdf8, #818cf8);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.hero p {
+    margin-top: 15px;
+    font-size: 18px;
+    max-width: 600px;
+}
+
+/* Sections */
+section {
+    padding: 80px 10%;
+}
+
+h2 {
+    margin-bottom: 30px;
+    font-size: 28px;
+    color: #38bdf8;
+}
+
+/* Cards */
+.card {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(56, 189, 248, 0.2);
+}
+
+/* Grid */
+.grid {
+    display: grid;
+    gap: 20px;
+}
+
+.grid-2 {
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+/* Skills */
+.skills span {
+    display: inline-block;
+    background: #334155;
+    padding: 8px 12px;
+    margin: 5px;
+    border-radius: 8px;
+    font-size: 13px;
+}
+
+/* Contact */
+.contact a {
+    display: inline-block;
+    margin-top: 10px;
+    color: #38bdf8;
+    text-decoration: none;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #64748b;
+}
+
+/* Responsive */
+@media(max-width: 768px){
+    .hero h1 {
+        font-size: 36px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav>
+    <div><strong>ZHAO RUNFENG</strong></div>
+    <div>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<!-- Hero -->
+<div class="hero">
+    <h1>ZHAO RUNFENG</h1>
+    <p>Film & Media Student at SKKU 🎬  
+    Exploring the future of AI-powered video production.</p>
+</div>
+
+<!-- About -->
+<section id="about">
+    <h2>👤 About Me</h2>
+    <div class="card">
+        <p>
+            I am a Film & Media student interested in AI video tools. 
+            I am passionate about exploring AI video production. 
+            As technology continues to advance, I believe AI video will better help us achieve our dreams in the future. 
+            <br><br>
+            Now, I have created an AI video production website, and I hope it can be helpful to you.
+        </p>
+    </div>
+</section>
+
+<!-- Projects -->
+<section id="projects">
+    <h2>🚀 Projects</h2>
+    <div class="grid grid-2">
+        <div class="card">
+            <h3>AI Video Tool Selector</h3>
+            <p style="margin-top:10px;">
+                This project aims to build a simple, user-friendly web application 
+                that compares popular AI video generation tools such as Pika, Runway, HeyGen, and Sora.
+            </p>
+            <p style="margin-top:10px;">
+                It helps users understand differences in features, pricing, video length, 
+                input types, and output quality.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- Skills -->
+<section id="skills">
+    <h2>🧠 Skills</h2>
+    <div class="card skills">
+        <span>AI Video Tools</span>
+        <span>Film Production</span>
+        <span>Video Editing</span>
+        <span>Content Creation</span>
+        <span>Streamlit</span>
+        <span>Creative Direction</span>
+    </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+    <h2>📬 Contact</h2>
+    <div class="card contact">
+        <p>Feel free to reach out for collaboration or discussion!</p>
+        <a href="#">📧 Email: your-email@example.com</a><br>
+        <a href="#">🌐 Portfolio / GitHub</a>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    © 2026 ZHAO RUNFENG. All rights reserved.
+</footer>
+
+</body>
+</html>
